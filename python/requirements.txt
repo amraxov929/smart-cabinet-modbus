@@ -1,0 +1,3 @@
+# pymodbus API'si minor surumler arasinda degisiyor (3.10'da slave=, 3.11+'ta device_id=,
+# 3.14'te datastore bastan yazildi). Bu yuzden araligi dar tutuyoruz.
+pymodbus>=3.14,<4.0
